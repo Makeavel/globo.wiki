@@ -1,4 +1,4 @@
-# Layout base do Site
+# Layout base da View
 
 ### O objetivo a ser alcançado é esse layout:
 
