@@ -9,4 +9,4 @@ CSS
 PHP
 
 
-Objetivo de Layout na página "Objetivo"
+Objetivo de Layout na página: [Objetivo](https://github.com/Makeavel/globo/wiki/Objetivo)
